@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 (nếu có) — 23 symptom checker online chẩn đoán và phân loại khẩn cấp thiếu chính xác (nghiên cứu Semigran và cộng sự, BMJ 2015)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | 23 công cụ kiểm tra triệu chứng trực tuyến (online symptom checker) miễn phí, bằng tiếng Anh; nhóm nghiên cứu thuộc Harvard Medical School đánh giá [1]. |
+| 2. Thời gian, địa điểm / bối cảnh | Nghiên cứu kiểm định (audit study) công bố trên BMJ ngày 08/07/2015 [1]. Bối cảnh: người dân tự nhập triệu chứng vào công cụ trực tuyến để biết mình có thể mắc bệnh gì và có cần đi khám hay không. |
+| 3. AI được dùng để làm gì | Nhận triệu chứng người dùng nhập, rồi (1) đưa ra danh sách chẩn đoán có thể xảy ra và (2) khuyên mức chăm sóc (triage): đi cấp cứu, đi khám, hay tự chăm sóc tại nhà [1]. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Kết quả nghiên cứu (đo trên ca bệnh mẫu, không phải bệnh nhân thật):** symptom checker đưa chẩn đoán đúng ở vị trí đầu tiên trong khoảng một phần ba số lần đánh giá, và khuyên mức chăm sóc phù hợp trong khoảng một nửa số lần đánh giá [1]. Kết luận của nguồn: "Triage advice from symptom checkers is generally risk averse", tức là thường khuyên đi khám cả khi tự chăm sóc là đủ [1].<br>**Nguy cơ:** với ca cấp cứu, vẫn có một phần lời khuyên không phù hợp, nên người dùng có thể đi khám muộn. |
+| 5. Số liệu có nguồn | 23 symptom checker được đánh giá, trong số 143 công cụ tìm thấy [1]<br>45 ca bệnh mẫu chuẩn hóa: 15 cấp cứu, 15 không cấp cứu, 15 tự chăm sóc [1]<br>770 lượt đánh giá chẩn đoán và 532 lượt đánh giá triage [1]<br>Chẩn đoán đúng ở vị trí đầu tiên: 34% (95% CI 31–37%); trong 3 vị trí đầu: 51% (47–54%); trong 20 vị trí đầu: 58% (55–62%) [1]<br>Với ca cấp cứu, chẩn đoán đúng ở vị trí đầu tiên chỉ 24% (19–30%) [1]<br>Lời khuyên triage phù hợp: 57% (52–61%) tổng thể; ca cấp cứu 80% (75–86%); ca không cấp cứu 55% (47–63%); ca tự chăm sóc 33% (26–40%) [1]<br>Tỷ lệ triage phù hợp giữa các công cụ dao động từ 33% đến 78% [1] |
+| 6. Nguồn | [1] Semigran H.L., Linder J.A., Gidengil C., Mehrotra A. · "Evaluation of symptom checkers for self diagnosis and triage: audit study" · BMJ 2015;351:h3480 · 08/07/2015 · https://pmc.ncbi.nlm.nih.gov/articles/PMC4496786/ (DOI 10.1136/bmj.h3480) |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo [1]): trên 45 ca mẫu, 23 symptom checker chẩn đoán đúng ở vị trí đầu 34%, khuyên triage phù hợp 57%; với ca cấp cứu, triage phù hợp 80% nhưng chẩn đoán đúng đầu tiên chỉ 24%; với ca tự chăm sóc, triage phù hợp chỉ 33%; nhóm tác giả kết luận lời khuyên thường "risk averse".<br>**Nhận định của tôi:** ở ca cấp cứu, 80% triage phù hợp nghĩa là khoảng 20% lượt đánh giá không đưa ra lời khuyên phù hợp (tôi tự tính từ [1]); nếu người dùng thật tin công cụ, đây là nhóm có thể bị chậm cấp cứu. Ngược lại, ở ca tự chăm sóc, việc khuyên đi khám quá mức có thể gây tốn kém và quá tải cơ sở y tế. Đây là suy luận, nguồn đo trên ca mẫu chứ không theo dõi người dùng thật.<br>**Chưa có bằng chứng:** có người dùng thật nào bị hại vì lời khuyên của symptom checker hay không; có bao nhiêu người dùng các công cụ này; các công cụ dùng machine learning hay cây quyết định do người viết (tôi chưa thấy nguồn mô tả kỹ thuật bên trong); kết quả năm 2015 còn đúng với các symptom checker hiện nay (kể cả chatbot dùng mô hình ngôn ngữ lớn) không. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi người dùng ở nhà, một mình, nhập triệu chứng của một **ca cấp cứu** vào symptom checker và nhận lời khuyên triage (đi cấp cứu, đi khám hay tự chăm sóc) **trước khi** gặp bất kỳ nhân viên y tế nào, rồi quyết định có đi viện ngay hay không. |
+| 2. Stakeholder bị ảnh hưởng | Người dùng symptom checker (người đang có triệu chứng); người thân tra cứu thay cho người bệnh (ví dụ cha mẹ tra cho con); bác sĩ và cơ sở y tế tiếp nhận người được khuyên đi khám không cần thiết; nhà cung cấp symptom checker. |
+| 3. Failure mode | **Lời khuyên gây hại (Harmful advice)**, có căn cứ: [1] đo triage phù hợp chỉ 57% tổng thể, 80% ở ca cấp cứu, tức là có lời khuyên y tế không phù hợp kể cả trong ca cần cấp cứu.<br>**Tin AI quá mức (Over reliance)**: chỉ là nguy cơ, chưa có căn cứ; [1] không khảo sát người dùng có làm theo lời khuyên hay không. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **Model / cơ sở tri thức**, vì nguồn mô tả các công cụ chẩn đoán đúng đầu tiên chỉ 34% và kết quả khác nhau nhiều giữa các công cụ (triage phù hợp 33% đến 78%) [1], cho thấy năng lực lõi của từng công cụ khác nhau. Giả thuyết thêm: **Safety system**, vì lời khuyên "risk averse" [1] gợi ý các công cụ được thiết kế để đẩy người dùng đi khám cho an toàn, nhưng vẫn không bắt hết ca cấp cứu. |
+| 5. Harm xảy ra là gì? | **Người dùng có ca cấp cứu:** nguy cơ (chưa xác nhận trên người thật) nhận lời khuyên không phù hợp và chậm đi cấp cứu, vì ở ca mẫu cấp cứu triage phù hợp chỉ 80% [1].<br>**Người dùng có bệnh nhẹ:** nguy cơ đi khám không cần thiết, tốn tiền và lo lắng, vì ở ca tự chăm sóc triage phù hợp chỉ 33% [1].<br>**Người thân tra cứu thay:** nguy cơ ra quyết định sai cho người mình chăm sóc (suy luận).<br>**Bác sĩ, cơ sở y tế:** nguy cơ quá tải vì người bệnh nhẹ được khuyên đi khám (suy luận từ kết luận "risk averse" [1]).<br>**Nhà cung cấp:** nguy cơ uy tín và pháp lý; đã xảy ra việc bị công bố hiệu năng kém trên tạp chí y khoa. |
+| 6. Harm lens | Injury (nguy cơ chậm cấp cứu) · Misinformation (chẩn đoán sai) · Financial loss (chi phí khám không cần thiết) |
+| 7. Severity | Cao (ở mức nguy cơ): với ca cấp cứu, [1] đo triage phù hợp 80% (75–86%), tức là có lượt đánh giá khuyên không phù hợp cho tình huống cần cấp cứu; và chẩn đoán đúng đầu tiên ở ca cấp cứu chỉ 24% [1]. Nghiên cứu dùng ca mẫu nên không có hậu quả thật được ghi nhận. |
+| 8. Scale | Trong nghiên cứu: 23 symptom checker, 45 ca mẫu, 770 lượt đánh giá chẩn đoán và 532 lượt đánh giá triage [1]. Số người dùng thật bị ảnh hưởng: Chưa đủ dữ liệu để đánh giá. |
+| 9. Probability | Trên ca mẫu: khả năng nhận lời khuyên triage không phù hợp khoảng 43% (tự tính từ 57% phù hợp [1]); khả năng chẩn đoán đầu tiên sai khoảng 66% (tự tính từ 34% đúng [1]). |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity và Probability: dựa trên tỷ lệ chẩn đoán đúng và triage phù hợp trong Abstract và Results của [1]; ghi rõ Severity là mức **nguy cơ** vì nghiên cứu dùng ca bệnh mẫu, không đo hậu quả trên người thật. Scale: chỉ có quy mô nghiên cứu; [1] không cho số người dùng thật. Frequency: nghiên cứu là một lần kiểm định trên ca mẫu, không theo dõi các công cụ được dùng bao nhiêu lần hay sai bao lâu một lần trong thực tế. |

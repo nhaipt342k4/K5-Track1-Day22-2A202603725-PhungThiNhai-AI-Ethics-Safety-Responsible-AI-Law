@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: Tròn tròn
+- Thành viên và ngành: Phùng Thị Nhài — Y tế / symptom checker / health assistant; Trần Thị Hà Anh — Giáo dục / AI tutor; Hoàng Minh Diệp — HR / tuyển dụng
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,15 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Y tế / symptom checker / health assistant (Phùng Thị Nhài) | Cao: AI tác động tới sức khỏe, tính mạng, khó đảo ngược; bệnh nhân không biết và không phản đối được kết quả thuật toán | Injury (nguy cơ) · Misinformation · Financial loss (case Epic Sepsis Model) | Model, có căn cứ một phần (nguồn đo AUC 0,63, bỏ sót 67% ca sepsis); Safety system (ngưỡng cảnh báo) là giả thuyết | Bác sĩ xem mọi cảnh báo, đề xuất của AI trước khi ra y lệnh, có quyền gạt và ghi lý do; hội đồng chuyên môn kiểm định model định kỳ theo từng nhóm bệnh nhân; symptom checker phải chuyển người ngay khi gặp dấu hiệu nguy hiểm |
+| Giáo dục / AI tutor (Trần Thị Hà Anh) | Cao: AI chấm, điều chỉnh điểm và gắn cờ gian lận (quyết định, không chỉ gợi ý), ảnh hưởng trực tiếp tới tốt nghiệp và vào đại học; người bị ảnh hưởng phần lớn chưa thành niên, khó phản đối; QĐ 33/2026 xếp giáo dục vào 6 lĩnh vực AI rủi ro cao | Opportunity loss (mất suất đại học) · Dignity loss · Mất lòng tin vào thể chế (case Ofqual điều chỉnh điểm A-level, 2020) | Giả thuyết: Model (thiết kế mô hình chuẩn hóa thống kê) và Safety system / quy trình (không có người xem lại các trường hợp bị hạ điểm trước khi công bố); nguồn không công bố kiến trúc chi tiết | Bắt buộc: giáo viên và hội đồng thi xem lại điểm bị AI hạ trước khi công bố, có quyền giữ điểm giáo viên; giảng viên và hội đồng kỷ luật xem cảnh báo gian lận trước khi lập biên bản, cho học sinh giải trình, không dùng điểm AI làm bằng chứng duy nhất; có kênh phúc khảo do người xử lý sau khi công bố |
+| HR / tuyển dụng (Hoàng Minh Diệp) | Cao: ở bước sàng lọc đầu, hồ sơ bị AI loại thường không ai đọc lại nên trên thực tế AI quyết định ai được đi tiếp; chạm tới việc làm, thu nhập và quyền không bị phân biệt đối xử; ứng viên thường không biết hồ sơ do AI chấm nên khó phản đối; EU AI Act xếp AI tuyển dụng vào nhóm rủi ro cao | Opportunity loss (mất cơ hội việc làm) · Dignity loss (bị đánh giá theo tuổi thay vì năng lực) (case Mobley v. Workday, 2025; mới là cáo buộc) | Giả thuyết: Model và dữ liệu huấn luyện; quy trình phía doanh nghiệp (hồ sơ bị AI loại mà không ai đọc lại); nguồn không công bố kiến trúc hệ thống | Recruiter được đào tạo về thiên lệch, có quyền gạt kết quả AI và ghi lý do; đọc lại hồ sơ bị AI loại (mẫu ngẫu nhiên và toàn bộ ca sát ngưỡng) trước khi gửi thư từ chối và trước khi chốt danh sách phỏng vấn; HR và pháp chế kiểm tra tỷ lệ đậu/rớt theo giới và tuổi mỗi quý; ứng viên được báo có AI tham gia và có kênh yêu cầu người xem lại |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả ba ngành đều được chấm Cao. Bàn thống nhất **Y tế** high stakes nhất: sai sót có thể gây tổn hại sức khỏe hoặc mất mạng, không đảo ngược được. **Giáo dục** đứng sau: AI quyết định trực tiếp kết quả của người chưa thành niên, nhưng điểm sai còn sửa được (Ofqual đảo ngược sau 4 ngày). **HR**: AI sàng lọc trên thực tế quyết định ai được đi tiếp, mất cơ hội việc làm là nghiêm trọng, nhưng vẫn còn cách sửa (xem lại hồ sơ, khiếu nại, kiện). | Epic Sepsis Model bỏ sót 67% ca sepsis (Nhài — Y tế); Ofqual điều chỉnh điểm A-level, 39,1% số điểm bị hạ (Hà Anh — Giáo dục); Workday sàng lọc ứng viên, vụ Mobley v. Workday: ứng viên trên 40 tuổi bị từ chối ở hơn 100 đơn (Diệp — HR) |
+| Harm nào hay lặp lại? | **Opportunity loss** lặp lại nhiều nhất: mất suất đại học (Giáo dục), mất cơ hội được chăm sóc bổ sung (Y tế), mất cơ hội việc làm (HR). **Dignity loss** đi kèm khi thuật toán đối xử khác nhau theo nhóm người. Riêng Y tế có thêm **Injury**. | Ofqual (Hà Anh — Giáo dục); thuật toán rủi ro sức khỏe thiên lệch chủng tộc, Obermeyer 2019 (Nhài — Y tế); Mobley v. Workday, cáo buộc thiên lệch theo tuổi (Diệp — HR) |
+| Layer nào hay bắt đầu lỗi? | **Model** (cách thiết kế mô hình, nhãn và dữ liệu huấn luyện) xuất hiện ở cả ba ngành, kèm **Safety system / quy trình** (ngưỡng tự động, không có người xem lại trước khi kết quả có hiệu lực). Mức chắc chắn: chỉ một phần có căn cứ (Epic: nguồn đo trực tiếp hiệu năng model; Obermeyer: nguồn nói rõ nhãn chi phí gây thiên lệch); Ofqual và Workday là **giả thuyết** vì nguồn không công bố kiến trúc; Workday còn đang là cáo buộc, chưa có phán quyết. Vì vậy kết luận này của bàn cũng chỉ ở mức giả thuyết. | Epic Sepsis Model, Model có căn cứ một phần (Nhài — Y tế); Ofqual, Model và quy trình là giả thuyết (Hà Anh — Giáo dục); Mobley v. Workday, Model và quy trình là giả thuyết (Diệp — HR) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Y tế** chặt nhất: bỏ sót một ca sepsis có thể gây tử vong và không sửa lại được, nên bác sĩ phải xem mọi cảnh báo trước khi ra y lệnh và model phải được kiểm định độc lập định kỳ. Pattern chung của bàn: chốt chặn của con người phải đặt **trước** khi quyết định của AI có hiệu lực (trước y lệnh, trước khi công bố điểm, trước khi gửi thư từ chối), vì sau đó rất khó sửa. HR cũng cần người đọc lại bắt buộc trước khi từ chối, vì một công cụ dùng chung có thể loại cùng một nhóm ứng viên ở nhiều công ty. | Epic Sepsis Model (Nhài — Y tế); Ofqual: điểm sai công bố 13/8, đến 17/8/2020 mới đảo ngược (Hà Anh — Giáo dục); Mobley v. Workday: một nền tảng dùng ở nhiều công ty, hồ sơ bị loại không ai đọc lại (Diệp — HR) |
