@@ -6,7 +6,7 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | Epic Systems Corporation · Epic Sepsis Model (ESM), model dự đoán nhiễm trùng huyết (sepsis) độc quyền, tích hợp trong hệ thống hồ sơ bệnh án điện tử của Epic. Nơi kiểm định độc lập: Michigan Medicine (hệ thống y tế của Đại học Michigan). |
+| 1. Tổ chức / sản phẩm AI | Epic Systems Corporation · Epic Sepsis Model (ESM), model dự đoán nhiễm trùng huyết (sepsis) độc quyền do Epic phát triển [1]. Nơi kiểm định độc lập: Michigan Medicine (hệ thống y tế của Đại học Michigan). |
 | 2. Thời gian, địa điểm / bối cảnh | Bệnh nhân nhập viện từ 06/12/2018 đến 20/10/2019 tại Michigan Medicine, Mỹ. Nghiên cứu hồi cứu (retrospective cohort) công bố ngày 21/06/2021 [1]. Theo nguồn, ESM được triển khai ở "hundreds of US hospitals" [1]. |
 | 3. AI được dùng để làm gì | Tính điểm nguy cơ sepsis cho bệnh nhân nội trú 15 phút một lần ("The ESM score, calculated every 15 minutes") [1]; khi điểm vượt ngưỡng, hệ thống phát cảnh báo để bác sĩ, điều dưỡng xem xét và xử trí sớm. |
 | 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra (kết quả kiểm định):** khi nhóm nghiên cứu độc lập kiểm tra trên bệnh nhân của Michigan Medicine, ESM phân biệt ca sepsis kém, bỏ sót phần lớn ca sepsis, đồng thời phát cảnh báo cho nhiều bệnh nhân không bị sepsis. Kết luận của nguồn: ESM có "poor discrimination and calibration in predicting the onset of sepsis" [1]. **Nguy cơ được nguồn phân tích:** việc model được dùng rộng dù hiệu năng kém "raises fundamental concerns about sepsis management on a national level" [1]. |

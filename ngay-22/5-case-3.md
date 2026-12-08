@@ -6,7 +6,7 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | 23 công cụ kiểm tra triệu chứng trực tuyến (online symptom checker) miễn phí, bằng tiếng Anh; nhóm nghiên cứu thuộc Harvard Medical School đánh giá [1]. |
+| 1. Tổ chức / sản phẩm AI | 23 công cụ kiểm tra triệu chứng trực tuyến (online symptom checker) miễn phí, bằng tiếng Anh; nhóm tác giả Semigran, Linder, Gidengil, Mehrotra đánh giá [1]. |
 | 2. Thời gian, địa điểm / bối cảnh | Nghiên cứu kiểm định (audit study) công bố trên BMJ ngày 08/07/2015 [1]. Bối cảnh: người dân tự nhập triệu chứng vào công cụ trực tuyến để biết mình có thể mắc bệnh gì và có cần đi khám hay không. |
 | 3. AI được dùng để làm gì | Nhận triệu chứng người dùng nhập, rồi (1) đưa ra danh sách chẩn đoán có thể xảy ra và (2) khuyên mức chăm sóc (triage): đi cấp cứu, đi khám, hay tự chăm sóc tại nhà [1]. |
 | 4. Vấn đề hoặc sự kiện đáng chú ý | **Kết quả nghiên cứu (đo trên ca bệnh mẫu, không phải bệnh nhân thật):** symptom checker đưa chẩn đoán đúng ở vị trí đầu tiên trong khoảng một phần ba số lần đánh giá, và khuyên mức chăm sóc phù hợp trong khoảng một nửa số lần đánh giá [1]. Kết luận của nguồn: "Triage advice from symptom checkers is generally risk averse", tức là thường khuyên đi khám cả khi tự chăm sóc là đủ [1].<br>**Nguy cơ:** với ca cấp cứu, vẫn có một phần lời khuyên không phù hợp, nên người dùng có thể đi khám muộn. |
